@@ -1,0 +1,18 @@
+.Titulo_principal{
+    color: midnightblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;
+}
+.contenedor {
+    color: black;
+    background-color: hwb(15 59% 0%);
+    border: 2px solid hwb(15 59% 0%);
+    border-radius: 10px;
+    text-align: center;    
+
+}
+body {
+    background-color: lightgrey;
+    text-align: center;
+}
